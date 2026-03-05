@@ -52,8 +52,8 @@ Application started. Press Ctrl+C to shut down.
 Swagger UI: http://localhost:5114/swagger
 API: http://localhost:5114/api/todoitems
 ``` 
-# 📁 Документация
-## 🌐 API Endpoints
+
+# 🌐 API Endpoints
 
 Все эндпоинты API доступны по базовому URL: `http://localhost:5114`
 
